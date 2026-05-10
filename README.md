@@ -1,6 +1,6 @@
 # Agentic Telegram Teaching Assistant
 
-This is a lightweight CPU-first implementation for the AUA NLP homework. The bot accepts PDF or PPTX lecture slides, extracts slide/page text, builds a lesson-planning package with a local GGUF model through `llama.cpp`, finds supporting web links, previews the result, and sends email only after approval.
+This is a lightweight CPU-first implementation of a Telegram bot which accepts PDF or PPTX lecture slides, extracts slide/page text, builds a lesson-planning package with a local GGUF model through `llama.cpp`, finds supporting web links, previews the result, and sends email only after approval.
 
 ## Model Choice
 
@@ -11,7 +11,6 @@ Use a small quantized instruct model on CPU. A good default is:
 - Context length: `4096`
 - Backend: `llama-cpp-python`, CPU threads from `LLM_THREADS`
 
-This stays under the requested ~2B parameter size and is much more realistic on a laptop CPU than larger 7B models. If your CPU is slow, `SmolLM2-1.7B-Instruct-GGUF` is also reasonable.
 
 Example server-free command used by this project:
 
